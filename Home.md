@@ -2,7 +2,7 @@
 
 # Bhosker3
 * [[about]]
-* [[LinkedIn]]
+* [LinkedIn](https://www.linkedin.com/in/benjaminhosker/)
 * [[email]]
 
 ## Capstone Design
