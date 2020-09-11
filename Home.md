@@ -11,7 +11,6 @@
 * [[Topic Idea 1]]
 * [[Topic Idea 2]]
 
-### References
 | Citation | 
  -- | -- | 
  [1] (references#1) | [“Anatomy of an APT Attack: Step by Step Approach.” Infosec Resources, 12 Sept. 2018] (https://resources.infosecinstitute.com/anatomy-of-an-apt-attack-step-by-step-approach/).
