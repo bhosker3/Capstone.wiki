@@ -7,7 +7,7 @@
 
 ## Capstone Design
 
-# Capstone Topic Ideas
+### Capstone Topic Ideas
 * [[Topic Idea 1]]
 * [[Topic Idea 2]]
 
