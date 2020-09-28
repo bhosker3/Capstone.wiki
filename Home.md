@@ -8,7 +8,7 @@
 ## Capstone Design
 
 ### Capstone Topic Ideas
-* [[APT Attack Lifecycle]]
+* [[Topic Idea 1]]
 * [[Topic Idea 2]]
 
 ### References
