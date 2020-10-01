@@ -8,7 +8,7 @@
 ## Capstone Design
 
 ### Capstone Topic Ideas
-* [[APT32 Attack Life-cycle: Operation Cobalt Kitty]]
+* [[APT 32 Attack Life-cycle: Operation Cobalt Kitty]]
 * [[Topic Idea 2]]
 
 ### References
