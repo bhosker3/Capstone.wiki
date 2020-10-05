@@ -1,6 +1,4 @@
 ## Ben Hosker's Capstone Wiki
-
-# Bhosker3
 * [[about]]
 * [LinkedIn](https://www.linkedin.com/in/benjaminhosker/)
 * [[email]]
