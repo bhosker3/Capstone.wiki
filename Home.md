@@ -1,4 +1,4 @@
-## Ben Hosker's Capstone Wiki
+## Ben Hosker & Josh Henderson's Capstone Wiki
 * [[about]]
 * [LinkedIn](https://www.linkedin.com/in/benjaminhosker/)
 * [[email]]
