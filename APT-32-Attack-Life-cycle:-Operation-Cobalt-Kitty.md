@@ -8,8 +8,8 @@ In the past year, I was a victim of a financial cybercrime attack; the feeling o
 The early stages of this project will be dedicated to researching different APTs and their effects on the cyber field. After studying the groups, I will begin the construction of my own closed environment, making it as close to a corporate network as possible, and begin the process of an attack. The ideal overall network will contain multiple firewalls, routers, and workstations segmented to be on their own individual networks. Each node will be configured with up-to-date security measures to help make the attack as realistic as possible. The configurations, attack process, and results will be demonstrated and documented so that others can understand the minds of criminals and the processes they are using to compromise organizations across the globe. 
 
 ### Objectives
-* [[Project 1 Board]](https://github.com/bhosker3/Capstone/projects/1)
-* [[Project 2 Board]](https://github.com/bhosker3/Capstone/projects/4)
+* [Project 1 Board](https://github.com/bhosker3/Capstone/projects/1)
+* [Project 2 Board](https://github.com/bhosker3/Capstone/projects/4)
 
 ## Notes From MindMap
 ### APT Demonstration & Analysis
