@@ -11,6 +11,8 @@ The early stages of this project will be dedicated to researching different APTs
 * [Project 1 Board](https://github.com/bhosker3/Capstone/projects/1)
 * [Project 2 Board](https://github.com/bhosker3/Capstone/projects/4)
 
+### Concerns
+* [Concerns and Implications 1]
 ## Notes From MindMap
 ### APT Demonstration & Analysis
 CCC-410-ITS Capstone Project
