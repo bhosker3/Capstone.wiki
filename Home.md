@@ -2,7 +2,7 @@
 * [[About]]
 * [Ben's LinkedIn](https://www.linkedin.com/in/benjaminhosker/)
 * [Josh's LinkedIn](https://www.linkedin.com/in/joshua-henderson-345629171/)
-* [[Email]]
+* [[Emails]]
 
 ## Capstone Design
 
