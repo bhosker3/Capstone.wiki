@@ -1,6 +1,7 @@
 ## Ben Hosker & Josh Henderson's Capstone Wiki
 * [[about]]
-* [LinkedIn](https://www.linkedin.com/in/benjaminhosker/)
+* [Ben's LinkedIn](https://www.linkedin.com/in/benjaminhosker/)
+* [Josh's LinkedIn](https://www.linkedin.com/in/joshua-henderson-345629171/)
 * [[email]]
 
 ## Capstone Design
