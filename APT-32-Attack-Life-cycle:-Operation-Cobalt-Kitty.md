@@ -13,6 +13,8 @@ The early stages of this project will be dedicated to researching different APTs
 
 ### Concerns
 * [[Concerns and Implications 1]]
+* [[Concerns and Implications 2]]
+
 ## Notes From MindMap
 ### APT Demonstration & Analysis
 CCC-410-ITS Capstone Project
