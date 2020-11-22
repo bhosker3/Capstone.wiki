@@ -15,7 +15,8 @@ Project 1 focused on the overall research of the APT32 Operation Cobalt Kitty At
 [Project 1 Board](https://github.com/bhosker3/Capstone/projects/1)
 
 #### Project Documentation
-[Documentation](https://github.com/bhosker3/Capstone/wiki/Project)
+[Main Research](https://github.com/bhosker3/Capstone/wiki/Project-1-Documentation-(Overall-Research))
+
 #### References
 | | Citation |
 | -- | -- | 
