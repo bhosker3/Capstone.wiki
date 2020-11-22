@@ -42,7 +42,8 @@ Project 2 focused on the analysis of the victim network that was affected by APT
 
 #### Project 2 Documentation
 [Victim Network Research & Plan](https://github.com/bhosker3/Capstone/blob/master/Victim%20Nework%20Research%20%26%20Plan.pdf)   
-[Victim Network Design](https://github.com/bhosker3/Capstone/blob/master/Victim%20Network%20Plan.JPG)
+[Victim Network Design](https://github.com/bhosker3/Capstone/blob/master/Victim%20Network%20Plan.JPG)   
+[Detailed Closed Environment Plan](
 
 #### Project 2 References
 | | Citation |
