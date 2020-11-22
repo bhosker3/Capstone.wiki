@@ -14,8 +14,9 @@ Project 1 focused on the overall research of the APT32 Operation Cobalt Kitty At
 #### Project Objectives
 [Project 1 Board](https://github.com/bhosker3/Capstone/projects/1)
 
-#### Project Documentation
-[Main Research](https://github.com/bhosker3/Capstone/blob/master/APT%2032%20-%20Operation%20Cobalt%20Kitty.pdf)
+#### Project 1 Documentation
+[Attack Lifecycle Research](https://github.com/bhosker3/Capstone/blob/master/APT%2032%20-%20Operation%20Cobalt%20Kitty.pdf)
+[Malware Research](https://github.com/bhosker3/Capstone/blob/master/Malware%20-%20Operation%20Cobalt%20Kitty.pdf)
 
 #### References
 | | Citation |
