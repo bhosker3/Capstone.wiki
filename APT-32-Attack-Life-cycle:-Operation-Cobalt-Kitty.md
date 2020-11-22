@@ -8,9 +8,25 @@ In the past year, I was a victim of a financial cybercrime attack; the feeling o
 The early stages of this project will be dedicated to researching different APTs and their effects on the cyber field. After studying the groups, I will begin the construction of my own closed environment, making it as close to a corporate network as possible, and begin the process of an attack. The ideal overall network will contain multiple firewalls, routers, and workstations segmented to be on their own individual networks. Each node will be configured with up-to-date security measures to help make the attack as realistic as possible. The configurations, attack process, and results will be demonstrated and documented so that others can understand the minds of criminals and the processes they are using to compromise organizations across the globe. 
 
 
-#### Project 1
+### Project 1
 Project 1 focused on the overall research of the APT32 Operation Cobalt Kitty Attack Lifecycle; the goal was to understand the timeline, plan, and tools used by APT32 to complete their mission.
-* [Project 1 Board](https://github.com/bhosker3/Capstone/projects/1)
+
+#### Project Objectives
+[Project 1 Board](https://github.com/bhosker3/Capstone/projects/1)
+
+#### Project Documentation
+[Documentation](https://github.com/bhosker3/Capstone/wiki/Project)
+#### References
+| | Citation |
+| -- | -- | 
+| [1](references#1) | [“Anatomy of an APT Attack: Step by Step Approach.” Infosec Resources, 12 Sept. 2018](https://resources.infosecinstitute.com/anatomy-of-an-apt-attack-step-by-step-approach/).
+|  | This source breaks down a typical lifecycle for an attack |
+| [2](references#2) | [APT32, SeaLotus, OceanLotus, APT-C-00, Group G0050 MITRE ATT&CK®](https://attack.mitre.org/groups/G0050/).
+|  | This is a breakdown of APT32 techniques being used to attack networks |
+| [3](references#3) | [Carr, Nick. Cyber Espionage Is Alive and Well: APT32 and the Threat to Global Corporations. May 2017](https://www.fireeye.com/blog/threat-research/2017/05/cyber-espionage-apt32.html)
+|  | Here, FireEye explains the background information of APT32 | 
+| [4](reference#5) | [Dahan, Assaf. Operation Cobalt Kitty: A Large-Scale APT in Asia Carried out by the OceanLotus Group](https://www.cybereason.com/blog/operation-cobalt-kitty-apt)
+| | A detailed analysis of the Operation Cobalt Kitty lifecycle |
 
 * [Project 2 Board](https://github.com/bhosker3/Capstone/projects/4)
 
