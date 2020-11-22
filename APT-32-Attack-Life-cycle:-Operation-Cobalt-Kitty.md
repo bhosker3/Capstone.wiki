@@ -41,5 +41,13 @@ Project 2 focused on the analysis of the victim network that was affected by APT
 * [Project 2 Board](https://github.com/bhosker3/Capstone/projects/4)
 
 #### Project 2 Documentation
+[Victim Netowork Research & Plan](https://github.com/bhosker3/Capstone/blob/master/Victim%20Nework%20Research%20%26%20Plan.pdf)
+[Victim Network Design](https://github.com/bhosker3/Capstone/blob/master/Victim%20Network%20Plan.JPG)
+
+#### Project 2 References
+| | Citation |
+| -- | -- | 
+| [1](reference#5) | [Dahan, Assaf. Operation Cobalt Kitty: A Large-Scale APT in Asia Carried out by the OceanLotus Group](https://www.cybereason.com/blog/operation-cobalt-kitty-apt)
+| | A detailed analysis of the Operation Cobalt Kitty lifecycle |
 
 
