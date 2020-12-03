@@ -7,6 +7,15 @@ In the past year, I (Ben Hosker) was a victim of a financial cybercrime attack; 
 ### Description
 The early stages of this project will be dedicated to researching different APTs and their effects on the cyber field. After studying the groups, I will begin the construction of my own closed environment, making it as close to a corporate network as possible, and begin the process of an attack. The ideal overall network will contain multiple firewalls, routers, and workstations segmented to be on their own individual networks. Each node will be configured with up-to-date security measures to help make the attack as realistic as possible. The configurations, attack process, and results will be demonstrated and documented so that others can understand the minds of criminals and the processes they are using to compromise organizations across the globe. 
 
+### Abstract
+Advanced Persistent Threat groups pose a major threat to organizations around the globe. Being able to understand and follow the malicious steps they take will help show organizations how to secure their networks in a more advanced manner. This project is an analysis of Cybereason's publication of APT32's _Operation Cobalt Kitty_ attack lifecycle which will lead to a full recreation of the attack in a controlled environment with the goal of learning how malicious actors successfully penetrate a company network. 
+
+### Problem
+APTs are not easy to keep out of networks and nearly impossible to eliminate their online presence. Through the years, FireEye has studied and collected information on 30+ advanced threat groups from all corners of the world. Some groups have the intention of causing physical damage to their adversary's network, while others seek private information held in an organization's servers. Often times, APTs are government-funded and will stop at nothing to achieve their goals, making them even more dangerous than lower-level attackers. 
+
+### Purpose
+Companies, like FireEye, study APT activity to discover the ways they are able to carry out their attacks to achieve their goals. This information is extremely valuable for the victim company and companies that wish to enhance their security. As members of the cybersecurity community, we understand the importance of publications that document the full attack lifecycle of an APT; however, there is a major difference in the level of learning between reading a publication and recreating the findings on our own. The purpose of this capstone project is to challenge ourselves with recreating an attack, specifically APT32's, to better understand exactly how an attacker can enter, move around, and extract private information for a company's network. This will not only help us understand attacks on a higher level, but will better prepare us for a future in the field of cybersecurity. 
+
 ### Concerns
 * [[Concerns and Implications 1]]
 * [[Concerns and Implications 2]]
