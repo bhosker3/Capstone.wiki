@@ -74,9 +74,12 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
 Available soon...
 
 #### Project 3 Dependencies
-[Network VMs](https://github.com/bhosker3/Capstone/blob/master/Detailed%20Closed%20Environment.JPG)   
-[Malicious Tools](https://github.com/bhosker3/Capstone/blob/master/Project%20Dependencies.JPG)
+[Network VMs](https://github.com/bhosker3/Capstone/blob/master/Detailed%20Closed%20Environment.JPG) 
+  * Relies on VMware vSphere environment
 
+[Malicious Tools](https://github.com/bhosker3/Capstone/blob/master/Project%20Dependencies.JPG)
+  * Only open source tools will be used for this project
+  * Some tools, such as Cobalt Strike, are too expensive and the same goals can be achieved using alternatives, such as Metasploit
 #### Project 3 Reflections
 Available soon...
 
