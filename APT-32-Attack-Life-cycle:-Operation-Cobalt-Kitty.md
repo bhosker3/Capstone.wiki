@@ -43,7 +43,6 @@ This portion of our Capstone project was about gathering the essential informati
 | [4](reference#5) | [Dahan, Assaf. Operation Cobalt Kitty: A Large-Scale APT in Asia Carried out by the OceanLotus Group](https://www.cybereason.com/blog/operation-cobalt-kitty-apt)
 | | A detailed analysis of the Operation Cobalt Kitty lifecycle |
 
-
 ## **Project 2**
 Project 2 focused on the analysis of the victim network that was affected by APT32; the goals were to research the systems and servers that had been compromised during the attack. Upon completing the fundamental research, our next goal was to recreate the victim network in our own closed environment. 
 
@@ -55,10 +54,29 @@ Project 2 focused on the analysis of the victim network that was affected by APT
 [Victim Network Design](https://github.com/bhosker3/Capstone/blob/master/Victim%20Network%20Plan.JPG)   
 [Detailed Closed Environment Plan](https://github.com/bhosker3/Capstone/blob/master/Detailed%20Closed%20Environment.JPG)
 
-#### Project 1 Reflections
+#### Project 2 Reflections
 Project 2 was a success as well. Our goals were to research the victim network and begin planning the architecture for our closed environment. We researched the victim network through the Cybereason publication and came up with a plan for the architecture and OS for the individual systems and servers on our network (see Project 2 Documentation). In coordination with Prof. Devin Paden, we will have our virtual machines created and placed in a VMware vSphere environment that provides access to both of us. Despite the deadline of 11/20/20 for Project 2, the construction and configurations of our network will continue through the end of our Fall 2020 semester. 
 
 #### Project 2 References
+| | Citation |
+| -- | -- | 
+| [1](reference#5) | [Dahan, Assaf. Operation Cobalt Kitty: A Large-Scale APT in Asia Carried out by the OceanLotus Group](https://www.cybereason.com/blog/operation-cobalt-kitty-apt)
+| | A detailed analysis of the Operation Cobalt Kitty lifecycle |
+
+
+## **Project 3**
+Project 3 will begin in the Spring 2020 Semester and will have 4 major goals associated with it. The starting goal will be the configuration of the entire controlled network; each of the 15 hosts will have to be placed in the correct network segment and configured to replicate an enterprise network. From here, we will be moving towards familiarizing ourselves with the tools of the attack. Once we have a strong understanding of the tools, we will move to the final goal of attacking the actual network. As we are attacking the network, we will be documenting the process for a final presentation of the project. 
+
+#### Project 3 Objectives
+* [Project 3 Board](https://github.com/bhosker3/Capstone/projects/5)
+
+#### Project 3 Documentation
+Available soon...
+
+#### Project 3 Reflections
+Available soon...
+
+#### Project 3 References
 | | Citation |
 | -- | -- | 
 | [1](reference#5) | [Dahan, Assaf. Operation Cobalt Kitty: A Large-Scale APT in Asia Carried out by the OceanLotus Group](https://www.cybereason.com/blog/operation-cobalt-kitty-apt)
