@@ -81,7 +81,7 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
   * Only open source tools will be used for this project
   * Some tools, such as Cobalt Strike, are too expensive and the same goals can be achieved using alternatives, such as Metasploit
 #### Project 3 Reflections
-Available soon...
+[Ben Hosker - Reflections]
 
 #### Project 3 References
 | | Citation |
