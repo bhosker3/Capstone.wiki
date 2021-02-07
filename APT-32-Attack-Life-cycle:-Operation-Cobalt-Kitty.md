@@ -81,8 +81,8 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
   * Only open source tools will be used for this project
   * Some tools, such as Cobalt Strike, are too expensive and the same goals can be achieved using alternatives, such as Metasploit
 #### Project 3 Reflections
-  * [Ben Hosker](https://github.com/bhosker3/Capstone/wiki/Capstone-Weekly-Implementation-Reflections-(Ben-Hosker))
-  * [Josh Henderson](https://github.com/bhosker3/Capstone/wiki/Capstone-Weekly-Implementation-Reflections-(Josh-Henderson))
+  * [Ben Hosker](https://github.com/bhosker3/Capstone/wiki/Weekly-Implementation-Reflections-(Ben-Hosker))
+  * [Josh Henderson](https://github.com/bhosker3/Capstone/wiki/Weekly-Implementation-Reflections-(Josh-Henderson))
 
 #### Project 3 References
 | | Citation |
