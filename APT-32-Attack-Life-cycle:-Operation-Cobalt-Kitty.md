@@ -68,16 +68,16 @@ Project 2 was a success as well. Our goals were to research the victim network a
 Project 3 will begin in the Spring 2020 Semester and will have 4 major goals associated with it. The starting goal will be the configuration of the entire controlled network; each of the 15 hosts will have to be placed in the correct network segment and configured to replicate an enterprise network. From here, we will be moving towards familiarizing ourselves with the tools of the attack. Once we have a strong understanding of the tools, we will move to the final goal of attacking the actual network. As we are attacking the network, we will be documenting the process for a final presentation of the project. 
 
 #### Project 3 Objectives
-* [Project 3 Board](https://github.com/bhosker3/Capstone/projects/5)
+  * [Project 3 Board](https://github.com/bhosker3/Capstone/projects/5)
 
 #### Project 3 Sprints
   * [Sprint 1](https://github.com/bhosker3/Capstone/wiki/Project-3-Sprint-1)
 
 #### Project 3 Dependencies
-  * [Network VMs](https://github.com/bhosker3/Capstone/blob/master/Detailed%20Closed%20Environment.JPG) 
+  [Network VMs](https://github.com/bhosker3/Capstone/blob/master/Detailed%20Closed%20Environment.JPG) 
   * Relies on VMware vSphere environment
 
-[Malicious Tools](https://github.com/bhosker3/Capstone/blob/master/Project%20Dependencies.JPG)
+  [Malicious Tools](https://github.com/bhosker3/Capstone/blob/master/Project%20Dependencies.JPG)
   * Only open source tools will be used for this project
   * Some tools, such as Cobalt Strike, are too expensive and the same goals can be achieved using alternatives, such as Metasploit
 #### Project 3 Reflections
