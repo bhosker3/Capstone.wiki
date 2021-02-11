@@ -17,7 +17,7 @@ The early stages of this project will be dedicated to researching different APTs
 * [[Concerns and Implications 1]]
 * [[Concerns and Implications 2]]
 
-## **Project 1**
+# **Project 1**
 Project 1 focused on the overall research of the APT32 Operation Cobalt Kitty Attack Lifecycle; the goal was to understand the timeline, plan, and tools used by APT32 to complete their mission.
 
 #### Project 1 Objectives
@@ -43,7 +43,7 @@ This portion of our Capstone project was about gathering the essential informati
 | [4](reference#5) | [Dahan, Assaf. Operation Cobalt Kitty: A Large-Scale APT in Asia Carried out by the OceanLotus Group](https://www.cybereason.com/blog/operation-cobalt-kitty-apt)
 | | A detailed analysis of the Operation Cobalt Kitty lifecycle |
 
-## **Project 2**
+# **Project 2**
 Project 2 focused on the analysis of the victim network that was affected by APT32; the goals were to research the systems and servers that had been compromised during the attack. Upon completing the fundamental research, our next goal was to recreate the victim network in our own closed environment. 
 
 #### Project 2 Objectives
@@ -64,7 +64,7 @@ Project 2 was a success as well. Our goals were to research the victim network a
 | | A detailed analysis of the Operation Cobalt Kitty lifecycle |
 
 
-## **Project 3**
+# **Project 3**
 Project 3 will begin in the Spring 2020 Semester and will have 4 major goals associated with it. The starting goal will be the configuration of the entire controlled network; each of the 15 hosts will have to be placed in the correct network segment and configured to replicate an enterprise network. From here, we will be moving towards familiarizing ourselves with the tools of the attack. Once we have a strong understanding of the tools, we will move to the final goal of attacking the actual network. As we are attacking the network, we will be documenting the process for a final presentation of the project. 
 
 #### Project 3 Objectives
