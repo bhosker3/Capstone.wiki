@@ -1,10 +1,14 @@
 ## Week 2
 
-The first goals of our semester long project was to plan out and assign addresses to the VMs that we currently have. By having this set up in the first weeks allows us to smoothly transition into working on building up our environment. 
+The first goal of our semester-long project was to plan out and assign addresses to the VMs that we currently have. Having this set up in the first weeks allows us to smoothly transition into working on building up our environment. 
 
 In the upcoming weeks, we will be obtaining the rest of our VMs and working on things like implementing our AD, DHCP, and DNS.
 
 ## Week 3
 
 This week consisted of us beginning the configuration process. Establishing our network is the first major task that needed to be completed to allow us to move forward with the attack. We will continue configuring our network in the upcoming days to complete the network environment. 
+
+## Week 4
+
+Week 4 consisted of finishing up the current VMs available in our network. The remaining VMs should be available this week which will allow us to finish the foundation of the project. From here, we will begin familiarizing ourselves with the necessary tools to complete the attack portion of the project. Fortunately, the tools we will need for the project have been introduced to us in previous classes, tools like Mimikatz and Metasploit, making this upcoming sprint less difficult than others. If possible, we can begin working on other tasks to help lighten the future workload. 
 
