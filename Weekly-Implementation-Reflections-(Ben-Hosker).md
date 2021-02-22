@@ -10,5 +10,5 @@ This week consisted of us beginning the configuration process. Establishing our 
 
 ## Week 4
 
-Week 4 consisted of finishing up the current VMs available in our network. The remaining VMs should be available this week which will allow us to finish the foundation of the project. From here, we will begin familiarizing ourselves with the necessary tools to complete the attack portion of the project. Fortunately, the tools we will need for the project have been introduced to us in previous classes, tools like Mimikatz and Metasploit, making this upcoming sprint less difficult than others. If possible, we can begin working on other tasks to help lighten the future workload. 
+Week 4 consisted of finishing up the current VMs available in our network. The remaining VMs should be available this week which will allow us to finish the foundation of the project. This week went smoothly, as we are both capable of configuring all types of OS and services on VMs. From here, we will begin familiarizing ourselves with the necessary tools to complete the attack portion of the project. Fortunately, the tools we will need for the project have been introduced to us in previous classes, tools like Mimikatz and Metasploit, making this upcoming sprint less difficult than others. If possible, we can begin working on other tasks to help lighten the future workload. 
 
