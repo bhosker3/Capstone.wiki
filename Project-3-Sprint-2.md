@@ -3,9 +3,9 @@ Due to a delay on the creation of the entirety of our VMs, Sprint 2 will begin w
 
 
 ### Objectives:
-Finish the configurations of VMs
-Download tools onto our attacking systems
-Practice using tools on victim systems
+* Finish the configurations of VMs   
+* Download tools onto our attacking systems   
+* Practice using tools on victim systems   
 
 ### Discrete Tasks:
 (Please see our Project 3 Board for current progress on this section.)
