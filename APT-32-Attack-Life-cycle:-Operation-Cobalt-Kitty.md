@@ -72,6 +72,7 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
 
 #### Project 3 Sprints
   * [Sprint 1](https://github.com/bhosker3/Capstone/wiki/Project-3-Sprint-1)
+* [Sprint 2](https://github.com/bhosker3/Capstone/wiki/Project-3-Sprint-2)
 
 #### Project 3 Dependencies
   [Network VMs](https://github.com/bhosker3/Capstone/blob/master/Detailed%20Closed%20Environment.JPG) 
