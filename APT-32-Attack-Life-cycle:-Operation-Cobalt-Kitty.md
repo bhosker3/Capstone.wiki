@@ -81,7 +81,7 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
   [Network Addresses](https://github.com/bhosker3/Capstone/blob/master/Network%20Addresses.JPG)
   * IP addresses for all systems within the controlled environment
 
-  [Network Configurations]
+  [Network Configurations](https://github.com/bhosker3/Capstone/wiki/Network-Configurations)
   * Configurations for each node in the network
 
   [Malicious Tools](https://github.com/bhosker3/Capstone/blob/master/Project%20Dependencies.JPG)
