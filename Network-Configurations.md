@@ -4,6 +4,6 @@
 
 [LAN](https://github.com/bhosker3/Capstone/wiki/LAN-Configuration)
 
-[OPT]
+[OPT](https://github.com/bhosker3/Capstone/wiki/OPT-Configurations)
 
-[DMZ]
+[DMZ](https://github.com/bhosker3/Capstone/wiki/DMZ-Configurations)
