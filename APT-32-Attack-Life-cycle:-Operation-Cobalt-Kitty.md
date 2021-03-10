@@ -81,6 +81,9 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
   [Network Addresses](https://github.com/bhosker3/Capstone/blob/master/Network%20Addresses.JPG)
   * IP addresses for all systems within the controlled environment
 
+  [Network Configurations]
+  * Configurations for each node in the network
+
   [Malicious Tools](https://github.com/bhosker3/Capstone/blob/master/Project%20Dependencies.JPG)
   * Only open source tools will be used for this project
   * Some tools, such as Cobalt Strike, are too expensive and the same goals can be achieved using alternatives, such as Metasploit
