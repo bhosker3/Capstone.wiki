@@ -8,3 +8,7 @@
 
 ## Workstation 2
 ### Windows 10
+
+## Ubuntu Workstation
+### Ubuntu 20.04 LTS
+* 
