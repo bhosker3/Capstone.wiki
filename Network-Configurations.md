@@ -2,7 +2,7 @@
 
 [WAN](https://github.com/bhosker3/Capstone/wiki/WAN-Configurations)
 
-[LAN]
+[LAN](https://github.com/bhosker3/Capstone/wiki/LAN-Configuration)
 
 [OPT]
 
