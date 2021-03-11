@@ -14,3 +14,6 @@ Week 4 consisted of finishing up the current VMs available in our network. The r
 
 ## Week 5
 This week consisted of planning out our testing with the tools needed for this project. We began refreshing our knowledge on tools like Metasploit so that our transition from configurations to attacking goes smoothly. We have not worked with Metasploit since last fall so practicing before actually implementing this into our project has proved to be meaningful. Next week will be continuing to practice and when the last of our VMs are configured, we will be moving into the attack portions of this project. 
+
+## Week 6
+I delayed this reflection a couple of days to wait for the remainder of our VMs to be established. With all of our VMs ready, we can work towards finishing the configurations, which should go smoothly. As mentioned in previous reflections, we have been practicing our attacking techniques as we waited for VMs, so once we have finished configurations, we will immediately move into the attack portion of this project. Our initial idea for Sprint 3 was the attack on the network so our timing still works out well. 
