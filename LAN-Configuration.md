@@ -1,5 +1,4 @@
-## Active Directory
-### Windows Server 2019 Standard
+## Active Directory (Windows Server 2019 Standard)
 
 
 ## Workstation 1
