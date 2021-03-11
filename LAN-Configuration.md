@@ -10,4 +10,3 @@
 
 ## Ubuntu Workstation
 ### Ubuntu 20.04 LTS
-* 
