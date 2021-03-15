@@ -78,7 +78,7 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
   [Network VMs](https://github.com/bhosker3/Capstone/blob/master/Detailed%20Closed%20Environment.JPG) 
   * Relies on VMware vSphere environment   
 
-  [Network Addresses](https://github.com/bhosker3/Capstone/blob/master/Network%20Addresses.JPG)
+  [Network Addresses](https://github.com/bhosker3/Capstone/blob/master/Network%20Addresses.PNG)
   * IP addresses for all systems within the controlled environment
 
   [Network Configurations](https://github.com/bhosker3/Capstone/wiki/Network-Configurations)
