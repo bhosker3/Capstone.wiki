@@ -17,3 +17,6 @@ This week consisted of planning out our testing with the tools needed for this p
 
 ## Week 6
 I delayed this reflection a couple of days to wait for the remainder of our VMs to be established. With all of our VMs ready, we can work towards finishing the configurations, which should go smoothly. We have completed configurations for a few of our new VMs but will be working on the rest this week. As mentioned in previous reflections, we have been practicing our attacking techniques as we waited for VMs, so once we have finished configurations, we will immediately move into the attack portion of this project. Our initial idea for Sprint 3 was the attack on the network so our timing still works out well. 
+
+## Week 7
+This week consisted of working on the configurations of our systems. We have configured almost all systems and services needed, including AD, DNS, DHCP, and only need to finish up the redundancy of our web/file/database servers. We are currently working on resolving an issue with the connection of our WordPress site with our databases, but once this is fixed, we can begin working on the attack process. The VMs should be fully configured by the end of the week and the attack portion of the project will be started by next week. 
