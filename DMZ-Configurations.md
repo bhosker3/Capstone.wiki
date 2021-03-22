@@ -15,9 +15,3 @@
 
 ## Database Server 2
 ### CentOS 7
-
-## File Server 1
-### Windows Server Core 2019
-
-## File Server 2
-### Windows Server Core 2019
