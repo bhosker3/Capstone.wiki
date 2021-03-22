@@ -20,3 +20,6 @@ I delayed this reflection a couple of days to wait for the remainder of our VMs 
 
 ## Week 7
 This week consisted of working on the configurations of our systems. We have configured almost all systems and services needed, including AD, DNS, DHCP, and only need to finish up the redundancy of our web/file/database servers. We are currently working on resolving an issue with the connection of our WordPress site with our databases, but once this is fixed, we can begin working on the attack process. The VMs should be fully configured by the end of the week and the attack portion of the project will be started by next week. 
+
+## Week 8
+As mentioned in Josh's reflection, this week was less dedicated to our capstone because of heavy workloads from our other classes and events outside of school. The last issue with the network is the connection between the web server and the database server. One cause may be through a non-supported combination of WordPress and PHP on our database servers. After solving this issue, our attack process will begin.
