@@ -1,13 +1,108 @@
-## Active Directory
+## Domain Controller
 ### Windows Server 2019 Standard
 
+#### Networking
+* Right-click the Ethernet icon in the taskbar tray and click **Open Network & Internet settings**
+* Select **Ethernet** and click **Change adapter options**
+* Right-click the network adapter (Ethernet0) and select **Properties**
+* Open the properties for **IPv4** and fill out the following static addresses:
+```
+IP address: 10.0.5.10
+Subnet mask: 255.255.255.0
+Default gateway: 10.0.5.1
+Preferred DNS server: 127.0.0.1
+```
+* Open File Explorer, right-click **This PC**, and select **Properties**
+* Click **Change settings** under **Computer name, domain, and workgroup settings**
+* Click **Change** under the default **Computer Name** tab
+* Rename the computer (AD-SRV19) and restart
 
+#### Roles & Features Installation
+* Open **Server Manager** if not already open, click **Manage** in the top right, and select **Add Roles and Features**
+* Check the following **Server Roles**:
+> * Active Directory Domain Services<br />
+> * DHCP Server<br />
+> * DNS Server<br />
+> * File Server (under File and Storage Services > File and iSCSI Services)<br />
+> * DFS Namespaces (under File and Storage Services > File and iSCSI Services)<br />
+> * DFS Replication (under File and Storage Services > File and iSCSI Services)<br />
+> * Storage Services (under File and Storage Services)
+* Check the following **Features** under Remote Server Administration Tools > Role Administration Tools:
+> * AD DS and AD LDS Tools
+> * DHCP Server Tools
+> * DNS Server Tools
+> * File Services Tools
+* Confirm and install the roles and features
+
+#### Active Directory
+* When prompted, promote the server to a domain controller
+* Select **Add a new forest** and name the domain (capstone.local)
+* Create and record the **Directory Services Restore Mode password**
+* After the install, open **Active Directory Users and Computers**
+* Navigate to the newly created domain and open the **Users** folder
+* Create a new named user, right-click the new user, and select **Properties**
+* Navigate to the **Member Of** tab and add the user to:
+> * Administrators
+> * Domain Admins
+> * Domain Users
+
+#### DHCP Configuration
+* Under the notification flag in the top right, select **Complete DHCP configuration**
+* Authorize the DHCP server in AD DS and commit
+* Open the **DHCP manager**, right-click **IPv4**, and select **New Scope**
+* Name the scope and define the range DHCP can utilize (10.0.5.100 - 10.0.5.200)
+* Ensure the **Subnet mask** is set to 255.255.255.0
+* Set the **Default gateway** to 10.0.5.1
+* DNS Server should already be pointing to the Domain Controller, however make sure to add the address if it isn't already populated
+* Select **Yes, I want to activate this scope now** and finish up the wizard
+
+#### DNS Configuration
+* Open the **DNS manager**, right-click **Forward Lookup Zones**, and select **New Zone**
+* Select **Primary zone** and name the zone (capstone.local)
+* Create a new file with the default file name and allow secure dynamic updates
+* Right-click **Reverse Lookup Zones** and select **New Zone**
+* Select **Primary zone**, **IPv4 Reverse Lookup Zone**, and set the **Network ID** to 10.0.5.
+* Create a new file with the default file name and allow secure dynamic updates
+* Add the following hosts to both the **Forward** and **Reverse Lookup Zones** once they've been configured and joined the domain:
+> * File01 (10.0.5.7)
+> * File02 (10.0.5.8)
+> * Ubuntu-lan (10.0.5.5)
+* Once DHCP is selected on the Windows 10 workstations, ping the Domain Controller (10.0.5.10)
+* This should automatically add records to the **DNS manager**
+* Ensure that all hosts have both forward and reverse pointers
+
+#### Distributed File System
+* Once the file servers (FILE01 & FILE02) have joined the domain, add the servers to the Server Manager:
+> * Right-click **All Servers** and select **Add Servers**
+> * Search for "FILE" in the search bar and add both FILE01 and FILE02
+* Click **Manage** and **Add Roles and Features** again
+* Select the "file01.capstone.local" server
+* Check the following **Server Roles** under File and Storage Services:
+> * File Server (under File and iSCSI Services)
+> * DFS Replication (under File and iSCSI Services)
+> * Storage Services
+* Right-click on FILE01 in **All Servers** and select **Computer Management**
+* Navigate to **Shared Folders**, right-click **Shares**, and select **New Share**
+* Create folder path (C:\file01), give administrators full access and read-only access to all other users
+* Follow the same steps to create a FILE02 share
+* Open **DFS Management** on the Domain Controller
+* Right-click **Namespaces** and select **New Namespace**
+* Assign the Domain Controller as the namespace server (AD-SRV19)
+* Name the namespace (fileshare) and click **Edit Settings**
+* Select **All users have read and write permissions**
+* Keep **Domain-based namespace** selected and finish up the wizard
+* Right-click on the newly created namespace and select **New Folder**
+* Name the folder (Capstone) and add the FILE01 and FILE02 folders as **Folder targets**
+* Hit yes when prompted to create a replication group to sync the folder targets
+* Add both FILE01 and FILE02 to the **DFS Replication Group** when prompted
+* Set the **Primary member** to FILE01, select **Full mesh**, and finish up the wizard
 
 ## Workstation 1
 ### Windows 10
 
 * Right-click the Ethernet icon in the taskbar tray and click **Open Network & Internet settings**
 * Select **Ethernet** and click **Change adapter options**
+* Right-click the network adapter (Ethernet0) and select **Properties**
 * Open the properties for **IPv4** and fill out the following static addresses:
 ```
 IP address: 10.0.5.100
@@ -26,17 +121,53 @@ Preferred DNS server: 10.0.5.10
 ## Workstation 2
 ### Windows 10
 
-
+* Right-click the Ethernet icon in the taskbar tray and click **Open Network & Internet settings**
+* Select **Ethernet** and click **Change adapter options**
+* Right-click the network adapter (Ethernet0) and select **Properties**
+* Open the properties for **IPv4** and fill out the following static addresses:
+```
+IP address: 10.0.5.101
+Subnet mask: 255.255.255.0
+Default gateway: 10.0.5.1
+Preferred DNS server: 10.0.5.10
+```
+* Once Active Directory is set up, open File Explorer, right-click **This PC**, and select **Properties**
+* Click **Change settings** under **Computer name, domain, and workgroup settings**
+* Click **Change** under the default **Computer Name** tab
+* Rename the computer (WIN10-1) and join the domain (capstone.local)
+* Use a previously created domain admin account to join the domain and restart the VM
+* Once DHCP is set up, navigate back to the **IPv4 Properties** and select **Obtain an IP address automatically**
+* Open CMD and run the **ipconfig /all** command to ensure an IP address has been assigned
 
 ## File Server 1
 ### Windows Server Core 2019
 
-
+* Run the following command:
+```sconfig```
+* Set **Windows Update Settings** to **Manual**
+* Fill out the following for **Network Settings**:
+```
+IP address: 10.0.5.7
+Subnet mask: 255.255.255.0
+Default gateway: 10.0.5.1
+Preferred DNS server: 10.0.5.10
+```
+* Set the **Computer Name** to "FILE01", join the domain (capstone.local) using a domain admin account, and restart
 
 ## File Server 2
 ### Windows Server Core 2019
 
-
+* Run the following command:
+```sconfig```
+* Set **Windows Update Settings** to **Manual**
+* Fill out the following for **Network Settings**:
+```
+IP address: 10.0.5.8
+Subnet mask: 255.255.255.0
+Default gateway: 10.0.5.1
+Preferred DNS server: 10.0.5.10
+```
+* Set the **Computer Name** to "FILE02", join the domain (capstone.local) using a domain admin account, and restart
 
 ## Ubuntu Workstation
 ### Ubuntu 20.04 LTS
