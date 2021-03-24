@@ -1,5 +1,14 @@
 ## VyOS Firewall Host
 
+### Set Hostname
+```
+* set system host-name Gateway
+```
+### Set System Name Server
+```
+* set system name-server 8.8.8.8
+```
+
 ### Establish Static Route
 ```
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
@@ -44,8 +53,23 @@ set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 * set nat source rule 25 outbound-interface eth3
 * set nat source rule 25 source address 10.0.7.0/24
 * set nat source rule 25 translation address masquerade
+```
 
 ### Configure DNS
 ```
+* set service dns forwarding allow-from 10.0.4.0/24
+* set service dns forwarding listen-address 10.0.4.1
+
 * set service dns forwarding allow-from 10.0.5.0/24
-* set service dns forwarding listen/
+* set service dns forwarding listen-address 10.0.5.1
+
+* set service dns forwarding allow-from 10.0.6.0/24
+* set service dns forwarding listen-address 10.0.6.1
+
+* set service dns forwarding allow-from 10.0.7.0/24
+* set service dns forwarding listen-address 10.0.7.1
+
+* set service dns forwarding system
+```
+
+### 
