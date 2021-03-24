@@ -69,6 +69,9 @@ set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 * set service dns forwarding allow-from 10.0.7.0/24
 * set service dns forwarding listen-address 10.0.7.1
 
+* set service dns forwarding allow-from 10.0.17.0/24
+* set service dns forwarding listen-address 10.0.17.70
+
 * set service dns forwarding system
 ```
 
