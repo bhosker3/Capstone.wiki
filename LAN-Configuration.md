@@ -169,6 +169,24 @@ Preferred DNS server: 10.0.5.10
 ```
 * Set the **Computer Name** to "FILE02", join the domain (capstone.local) using a domain admin account, and restart
 
+
+## Web Server 1
+### CentOS 7
+* Configure networking by typing the command 
+```nmtui```
+```
+* Change the IPv4 address from ```automatic``` to ```manual``` and enter the following values:
+```
+IP Address: 10.0.5.102/24
+Default Gateway: 10.0.5.1
+Preferred DNS server: 10.0.5.10
+```
+* From here, we will begin the installation and configuration of [Bolt CMS](https://boltcms.io/), an open-source blog site hosted on our CentOS 7 box
+*
+
+
+
+
 ## Ubuntu Workstation
 ### Ubuntu 20.04 LTS
 
