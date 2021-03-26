@@ -307,7 +307,38 @@ mv src/Site/CustomisationExtension.php.dist src/Site/CustomisationExtension.php
 ```
 sudo chown -R nginx:nginx /var/www/bolt
 ```
-* 
+* Edit the ```www.conf``` file to set the user and group to ```nginx```
+```
+sudo nano /etc/php-fpm.d/www.conf
+# user = nginx
+# group = nginx
+```
+* Restart ```php-fpm.service```
+```
+sudo systemctl restart php-fpm.service
+```
+* Change the supported database to ```mysql``` in the ```config.yml``` file
+```
+sudo nano /var/www/bolt/app/config/config.yml
+```
+```
+database:
+    driver: mysql
+    username: bolt
+    password: password
+    databasename: bolt_cms
+    host: 10.0.5.104
+    port: 3306
+```
+* Open port ```3306``` on the firewall
+```
+sudo firewall-cmd --add-port=3306/tcp --permanent --zone=public
+```
+```
+sudo systemctl restart firewall
+```
+* To complete the installation of Bolt CMS, use a web browser to access the web server IP address and follow the Bolt CMS installation wizard
+
 
 
 
