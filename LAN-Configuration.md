@@ -1,3 +1,5 @@
+[Domain Controller](https://github.com/bhosker3/Capstone/wiki/Domain-Controller-Configuration)
+
 ## Domain Controller
 ### Windows Server 2019 Standard
 
