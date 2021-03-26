@@ -296,7 +296,18 @@ rm bolt-latest.zip
 mv bolt-v3.4.9/* bolt-v3.4.9/.* .  # Just press enter on warning
 rmdir bolt-v3.4.9/
 ``` 
-
+* Finish the installation by renaming the following files:
+```
+mv .bolt.yml.dist .bolt.yml
+mv composer.json.dist composer.json
+mv composer.lock.dist composer.lock
+mv src/Site/CustomisationExtension.php.dist src/Site/CustomisationExtension.php 
+```
+* Change the ownership of the ```/var/www/bolt``` directory to ```nginx```
+```
+sudo chown -R nginx:nginx /var/www/bolt
+```
+* 
 
 
 
