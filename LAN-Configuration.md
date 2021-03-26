@@ -2,6 +2,8 @@
 
 [Workstation 1](https://github.com/bhosker3/Capstone/wiki/Workstation-1-Configuration)
 
+[Workstation 2](https://github.com/bhosker3/Capstone/wiki/Workstation-2-Configuration)
+
 ## Domain Controller
 ### Windows Server 2019 Standard
 
