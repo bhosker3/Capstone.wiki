@@ -1,4 +1,3 @@
-## File Server 1
 ### Windows Server Core 2019
 
 * Run the following command:
