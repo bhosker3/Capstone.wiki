@@ -6,6 +6,7 @@
 
 [File Server 1](https://github.com/bhosker3/Capstone/wiki/File-Server-1-Configuration)
 
+[File Server 2](https://github.com/bhosker3/Capstone/wiki/File-Server-2-Configuration)
 
 ## File Server 1
 ### Windows Server Core 2019
