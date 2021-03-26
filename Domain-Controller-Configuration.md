@@ -1,4 +1,3 @@
-## Domain Controller
 ### Windows Server 2019 Standard
 
 #### Networking
