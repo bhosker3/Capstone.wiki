@@ -10,3 +10,7 @@
 
 [Web Server 1](https://github.com/bhosker3/Capstone/wiki/Web-Server-1-Configuration)
 
+[Web Server 2](https://github.com/bhosker3/Capstone/wiki/Web-Server-2-Configuration)
+
+[Database Server 1](https://github.com/bhosker3/Capstone/wiki/Database-Server-1-Configuration)
+
