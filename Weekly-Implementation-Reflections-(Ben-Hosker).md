@@ -23,3 +23,6 @@ This week consisted of working on the configurations of our systems. We have con
 
 ## Week 8
 As mentioned in Josh's reflection, this week was less dedicated to our capstone because of heavy workloads from our other classes and events outside of school. The last issue with the network is the connection between the web server and the database server. One cause may be through a non-supported combination of WordPress and PHP on our database servers. After solving this issue, our attack process will begin.
+
+## Week 9 
+This week has been focused on finishing up our configurations for our network. We have resolved our web/database issue by switching from WordPress to Bolt CMS, which is another blog service. The bright side to this is now we understand how to establish another blog site on our systems and got to sharpen our skills with MYSQL. As of now, we simply need to finish our proxy servers, and then we will begin our attack portion of the project. Fortunately, we have been prepping for this part of the project by gathering payloads and working on a plan to attack our servers so this part should go rather smoothly and quickly. 
