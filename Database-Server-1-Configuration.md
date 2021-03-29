@@ -4,7 +4,7 @@
 
 * Change the IPv4 address from ```automatic``` to ```manual``` and enter the following values:
 ```
-IP Address: 10.0.5.105/24
+IP Address: 10.0.5.104/24
 Default Gateway: 10.0.5.1
 Preferred DNS server: 10.0.5.10
 ```
@@ -33,7 +33,7 @@ mysql -u root -p
 mysql> create database 'bolt_cms';
 
 mysql> create user 'bolt'@'localhost' identified by 'password';
-mysql> create user 'bolt'@'10.0.5.104' identified by 'password';
+mysql> create user 'bolt'@'10.0.5.102' identified by 'password';
 
 mysql> grant all on 'bolt_cms'.* to 'bolt'@'localhost'
 mysql> grant all on 'bolt_cms'.* to 'bolt'@'10.0.5.104'
