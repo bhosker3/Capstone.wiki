@@ -29,12 +29,16 @@ mysql_secure_installation
 ```
 # Hit enter when prompted for the root password
 mysql -u root -p
+
 mysql> create database 'bolt_cms';
+
 mysql> create user 'bolt'@'localhost' identified by 'password';
 mysql> create user 'bolt'@'10.0.5.104' identified by 'password';
+
 mysql> grant all on 'bolt_cms'.* to 'bolt'@'localhost'
 mysql> grant all on 'bolt_cms'.* to 'bolt'@'10.0.5.104'
 mysql> flush privileges;
+
 mysql> exit
 ```
 * Open port ```3306``` on the database firewall
