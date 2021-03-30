@@ -36,7 +36,7 @@ mysql> create user 'bolt'@'localhost' identified by 'password';
 mysql> create user 'bolt'@'10.0.5.102' identified by 'password';
 
 mysql> grant all on 'bolt_cms'.* to 'bolt'@'localhost'
-mysql> grant all on 'bolt_cms'.* to 'bolt'@'10.0.5.104'
+mysql> grant all on 'bolt_cms'.* to 'bolt'@'10.0.5.102'
 mysql> flush privileges;
 
 mysql> exit
