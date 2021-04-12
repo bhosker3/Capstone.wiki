@@ -99,7 +99,7 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
 
 
 # **Project 4**
-Project 3 will begin in the Spring 2020 Semester and will have 4 major goals associated with it. The starting goal will be the configuration of the entire controlled network; each of the 15 hosts will have to be placed in the correct network segment and configured to replicate an enterprise network. From here, we will be moving towards familiarizing ourselves with the tools of the attack. Once we have a strong understanding of the tools, we will move to the final goal of attacking the actual network. As we are attacking the network, we will be documenting the process for a final presentation of the project. 
+The main goal of Project 4 is to attack our victim network that we have spent the semester building. Now that the configuration stage is complete, all of our efforts will be put towards the attack, allowing us to pay close attention to all details relating to the attack. This project will begin with refreshing ourselves on the real APT32 attack to understand each step they took to successfully exfiltrate the data they were after. Once we understand each detail of the attack, we will be creating a plan of our own with minor changes to make this attack possible, as we are only students and not an APT. Once the plan is complete, the attack on the victim network will begin. Our attack will be fully documented to provide viewers an explanation of all the steps required to successfully execute an attack in this manner. In the future, this Wiki will contain a page dedicated to the attack.   
 
 #### Project 4 Objectives
   * [Project 4 Board](https://github.com/bhosker3/Capstone/projects/7)
@@ -118,6 +118,7 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
   [Malicious Tools](https://github.com/bhosker3/Capstone/blob/master/Project%20Dependencies.JPG)
   * Only open source tools will be used for this project
   * Some tools, such as Cobalt Strike, are too expensive and the same goals can be achieved using alternatives, such as Metasploit
+
 #### Project 4 Reflections
   * [Ben Hosker](https://github.com/bhosker3/Capstone/wiki/Weekly-Implementation-Reflections-(Ben-Hosker))
   * [Josh Henderson](https://github.com/bhosker3/Capstone/wiki/Weekly-Implementation-Reflections-(Josh-Henderson))
