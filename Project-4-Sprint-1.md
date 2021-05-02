@@ -11,4 +11,17 @@ Project 4 Sprint one is focused on a re-studying of the Cybereason [APT32 Attack
 ### Discrete Tasks:
 (Please see our [Project 4 Board](https://github.com/bhosker3/Capstone/projects/7) for current progress on this section.)  
 
-### References:
+### Named & Open Source Exploits:
+| | Citation |
+| -- | -- | 
+| 1 | [creddump](https://github.com/moyix/creddump)
+| 2 | [Don't Kill My Cat](https://github.com/Mr-Un1k0d3r/DKMC)
+| 3 | [GetPassword_x64](https://github.com/k8gege/K8tools/blob/master/GetPassword_x64.rar)
+| | [GetPassword_x32](http://kxz.pw/Windows/%E5%BA%94%E7%94%A8%E5%B7%A5%E5%85%B7/GetPassword_x32.exe)
+| 4 | [HookPasswordChange](https://github.com/clymb3r/Misc-Windows-Hacking/tree/master/HookPasswordChange)
+| 5 | [Invoke-Obfuscation](https://github.com/danielbohannon/Invoke-Obfuscation)
+| 6 | [MimiKatz](https://github.com/gentilkiwi/mimikatz/wiki) 
+| 7 | [NetCat](http://netcat.sourceforge.net/) 
+| 8 | [PSUnlock](https://github.com/p3nt4/PSUnlock)
+| | [PowerShdll](https://github.com/p3nt4/PowerShdll)
+| 9 | [VaultPasswordDecryptor](https://securityxploded.com/windows-vault-password-decryptor.php)
