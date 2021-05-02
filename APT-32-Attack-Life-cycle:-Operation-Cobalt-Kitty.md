@@ -120,7 +120,7 @@ The main goal of Project 4 is to attack our victim network that we have spent th
   * Some tools, such as Cobalt Strike, are too expensive and the same goals can be achieved using alternatives, such as Metasploit
 
   [Attack Process](https://github.com/bhosker3/Capstone/wiki/Attack-Process)
-  * A generalized look at how APT32 successfully compromised an organizations network
+  * A generalized look at how we attack our own victim network based on how APT32 successfully compromised an organizations network
 
 #### Project 4 Reflections
   * [Ben Hosker](https://github.com/bhosker3/Capstone/wiki/Weekly-Implementation-Reflections-(Ben-Hosker))
