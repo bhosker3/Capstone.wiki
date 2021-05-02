@@ -8,4 +8,4 @@ Due to a delay on the creation of the entirety of our VMs, Sprint 2 will begin w
 * Practice using tools on victim systems   
 
 ### Discrete Tasks:
-(Please see our [Project 3](https://github.com/bhosker3/Capstone/projects/5) Board for current progress on this section.)
+(Please see our [Project 3](https://github.com/bhosker3/Capstone/projects/5) board for current progress on this section.)
