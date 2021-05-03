@@ -7,17 +7,16 @@ In the past year, I (Ben Hosker) was a victim of a financial cybercrime attack; 
 ### Description
 The early stages of this project will be dedicated to researching different APTs and their effects on the cyber field. After studying the groups, we will begin the construction of our own closed environment, making it as close to a corporate network as possible, and begin the process of an attack. The ideal overall network will contain multiple firewalls, routers, and workstations segmented to be on their own individual networks. Each node will be configured with up-to-date security measures to help make the attack as realistic as possible. The configurations, attack process, and results will be demonstrated and documented so that others can understand the minds of criminals and the processes they are using to compromise organizations across the globe. 
 
-### Abstract, Problem, and Purpose
+### Project Tabs
 * [[Abstract, Problem, and Purpose]]
-
-### Background and History
 * [[Background and History]]
-
-### Concerns
 * [[Concerns and Implications 1]]
 * [[Concerns and Implications 2]]
 
-# **Project 1**
+***
+
+## **Project 1**
+
 Project 1 focused on the overall research of the APT32 Operation Cobalt Kitty Attack Lifecycle; the goal was to understand the timeline, plan, and tools used by APT32 to complete their mission.
 
 #### Project 1 Objectives
@@ -43,7 +42,11 @@ This portion of our Capstone project was about gathering the essential informati
 | [4](reference#5) | [Dahan, Assaf. Operation Cobalt Kitty: A Large-Scale APT in Asia Carried out by the OceanLotus Group](https://www.cybereason.com/blog/operation-cobalt-kitty-apt)
 | | A detailed analysis of the Operation Cobalt Kitty lifecycle |
 
-# **Project 2**
+
+***
+
+
+## **Project 2**
 Project 2 focused on the analysis of the victim network that was affected by APT32; the goals were to research the systems and servers that had been compromised during the attack. Upon completing the fundamental research, our next goal was to recreate the victim network in our own closed environment. 
 
 #### Project 2 Objectives
@@ -64,7 +67,10 @@ Project 2 was a success as well. Our goals were to research the victim network a
 | | A detailed analysis of the Operation Cobalt Kitty lifecycle |
 
 
-# **Project 3**
+***
+
+
+## **Project 3**
 Project 3 will begin in the Spring 2020 Semester and will have 4 major goals associated with it. The starting goal will be the configuration of the entire controlled network; each of the 15 hosts will have to be placed in the correct network segment and configured to replicate an enterprise network. From here, we will be moving towards familiarizing ourselves with the tools of the attack. Once we have a strong understanding of the tools, we will move to the final goal of attacking the actual network. As we are attacking the network, we will be documenting the process for a final presentation of the project. 
 
 #### Project 3 Objectives
@@ -96,6 +102,9 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
 | -- | -- | 
 | [1](reference#5) | [Dahan, Assaf. Operation Cobalt Kitty: A Large-Scale APT in Asia Carried out by the OceanLotus Group](https://www.cybereason.com/blog/operation-cobalt-kitty-apt)
 | | A detailed analysis of the Operation Cobalt Kitty lifecycle |
+
+
+***
 
 
 # **Project 4**
