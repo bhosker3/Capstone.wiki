@@ -15,7 +15,3 @@
 [Database Server 1](https://github.com/bhosker3/Capstone/wiki/Database-Server-1-Configuration)
 
 [Database Server 2](https://github.com/bhosker3/Capstone/wiki/Database-Server-2-Configuration)
-
-[Proxy Server 1](https://github.com/bhosker3/Capstone/wiki/Proxy-Server-1-Configuration)
-
-[Proxy Server 2](https://github.com/bhosker3/Capstone/wiki/Proxy-Server-2-Configuration)
