@@ -9,8 +9,20 @@
   * Project Board 
   * Victim Network Research
   * Victim Network Design
-  *
-### Project 3
+  * Victim Host Specifications
 
+### Project 3
+  * Project 3 Board
+  * Sprint 1
+  * Sprint 2
+  * Network Addresses
+  * Network Configurations
+  * APT32 Tools 
+  * Reflections
 
 ### Project 4
+  * Project 4 Board
+  * Sprint 1
+  * Sprint 2
+  * Attack Process 
+  * Reflections
