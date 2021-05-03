@@ -9,8 +9,7 @@ Please use the links below to navigate through our project...
 
 #### Author Information
 * [Ben Hosker](https://github.com/bhosker3/Capstone/wiki/Ben-Hosker)
-* [Josh's LinkedIn](https://www.linkedin.com/in/joshua-henderson-345629171/)
-* [[Emails]]
+* [Josh Henderson](https://github.com/bhosker3/Capstone/wiki/Josh-Henderson)
 
 
 ### [[References]]
