@@ -6,13 +6,10 @@ Welcome to Our Senior Capstone Project!
 Please use the links below to navigate through our project...
 
 
-#### Project Linls
+#### Project Links
 * [Main Documentation Page](https://github.com/bhosker3/Capstone/wiki/APT-32-Attack-Life-Cycle%3A-Operation-Cobalt-Kitty)
-* [References](
+* [References](https://github.com/bhosker3/Capstone/wiki/References)
 
 #### Author Information
 * [Ben Hosker](https://github.com/bhosker3/Capstone/wiki/Ben-Hosker)
 * [Josh Henderson](https://github.com/bhosker3/Capstone/wiki/Josh-Henderson)
-
-
-### [[References]]
