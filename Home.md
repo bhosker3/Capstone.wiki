@@ -8,7 +8,7 @@ Please use the links below to navigate through our project...
 * [[APT 32 Attack Life-cycle: Operation Cobalt Kitty]]
 
 #### Author Information
-* [Ben's LinkedIn](https://www.linkedin.com/in/benjaminhosker/)
+* [Ben Hosker](https://github.com/bhosker3/Capstone/wiki/Ben-Hosker)
 * [Josh's LinkedIn](https://www.linkedin.com/in/joshua-henderson-345629171/)
 * [[Emails]]
 
