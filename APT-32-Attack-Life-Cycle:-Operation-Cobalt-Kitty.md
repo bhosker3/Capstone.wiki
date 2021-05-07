@@ -55,7 +55,7 @@ Project 2 focused on the analysis of the victim network that was affected by APT
 #### Project 2 Documentation
 [Victim Network Research & Plan](https://github.com/bhosker3/Capstone/blob/master/Victim%20Nework%20Research%20%26%20Plan.pdf)   
 [Victim Network Design](https://github.com/bhosker3/Capstone/blob/master/Victim%20Network%20Plan.JPG)   
-[Detailed Closed Environment Plan](https://github.com/bhosker3/Capstone/blob/master/Detailed%20Closed%20Environment.JPG)
+[Victim Host Specifications](https://github.com/bhosker3/Capstone/blob/master/Detailed%20Closed%20Environment.JPG)
 
 #### Project 2 Reflections
 Project 2 was a success as well. Our goals were to research the victim network and begin planning the architecture for our closed environment. We researched the victim network through the Cybereason publication and came up with a plan for the architecture and OS for the individual systems and servers on our network (see Project 2 Documentation). In coordination with Prof. Devin Paden, we will have our virtual machines created and placed in a VMware vSphere environment that provides access to both of us. Despite the deadline of 11/20/20 for Project 2, the construction and configurations of our network will continue through the end of our Fall 2020 semester. 
