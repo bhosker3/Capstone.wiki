@@ -1,7 +1,7 @@
 ## **Capstone Guide**
 
 ### Project 1
-  * Project Board
+  * [Project Board](https://github.com/bhosker3/Capstone/projects/1)
   * Attack Lifecycle Research
   * Malware Research
 
