@@ -1,4 +1,4 @@
-# Topic: APT Demonstration and Analysis
+# Main Documentation Page
 Understanding how cyber-criminals operate and successfully compromise networks is a major leap towards being able to stop them. Throughout our capstone project, we will be researching the processes APT (Advanced Persistent Threat) groups use to breach company cyber defenses; ultimately, we are working towards our own demonstration and documentation of the full attack process. Upon completion, our project will be able to teach others on the prevention of common techniques used by the most dangerous cyber-criminal organizations. 
 
 ### Overview
