@@ -1,4 +1,4 @@
-## Topic: APT Demonstration and Analysis
+# Topic: APT Demonstration and Analysis
 Understanding how cyber-criminals operate and successfully compromise networks is a major leap towards being able to stop them. Throughout our capstone project, we will be researching the processes APT (Advanced Persistent Threat) groups use to breach company cyber defenses; ultimately, we are working towards our own demonstration and documentation of the full attack process. Upon completion, our project will be able to teach others on the prevention of common techniques used by the most dangerous cyber-criminal organizations. 
 
 ### Overview
@@ -15,7 +15,7 @@ The early stages of this project will be dedicated to researching different APTs
 
 ***
 
-## **Project 1**
+# **Project 1**
 
 Project 1 focused on the overall research of the APT32 Operation Cobalt Kitty Attack Lifecycle; the goal was to understand the timeline, plan, and tools used by APT32 to complete their mission.
 
@@ -46,7 +46,7 @@ This portion of our Capstone project was about gathering the essential informati
 ***
 
 
-## **Project 2**
+# **Project 2**
 Project 2 focused on the analysis of the victim network that was affected by APT32; the goals were to research the systems and servers that had been compromised during the attack. Upon completing the fundamental research, our next goal was to recreate the victim network in our own closed environment. 
 
 ### Project 2 Objectives
@@ -70,7 +70,7 @@ Project 2 was a success as well. Our goals were to research the victim network a
 ***
 
 
-## **Project 3**
+# **Project 3**
 Project 3 will begin in the Spring 2020 Semester and will have 4 major goals associated with it. The starting goal will be the configuration of the entire controlled network; each of the 15 hosts will have to be placed in the correct network segment and configured to replicate an enterprise network. From here, we will be moving towards familiarizing ourselves with the tools of the attack. Once we have a strong understanding of the tools, we will move to the final goal of attacking the actual network. As we are attacking the network, we will be documenting the process for a final presentation of the project. 
 
 ### Project 3 Objectives
@@ -107,7 +107,7 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
 ***
 
 
-## **Project 4**
+# **Project 4**
 The main goal of Project 4 is to attack our victim network that we have spent the semester building. Now that the configuration stage is complete, all of our efforts will be put towards the attack, allowing us to pay close attention to all details relating to the attack. This project will begin with refreshing ourselves on the real APT32 attack to understand each step they took to successfully exfiltrate the data they were after. Once we understand each detail of the attack, we will be creating a plan of our own with minor changes to make this attack possible, as we are only students and not an APT. Once the plan is complete, the attack on the victim network will begin. Our attack will be fully documented to provide viewers an explanation of all the steps required to successfully execute an attack in this manner. In the future, this Wiki will contain a page dedicated to the attack.   
 
 ### Project 4 Objectives
