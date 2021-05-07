@@ -50,7 +50,7 @@ This portion of our Capstone project was about gathering the essential informati
 Project 2 focused on the analysis of the victim network that was affected by APT32; the goals were to research the systems and servers that had been compromised during the attack. Upon completing the fundamental research, our next goal was to recreate the victim network in our own closed environment. 
 
 #### Project 2 Objectives
-* [Project 2 Board](https://github.com/bhosker3/Capstone/projects/4)
+[Project 2 Board](https://github.com/bhosker3/Capstone/projects/4)
 
 #### Project 2 Documentation
 [Victim Network Research & Plan](https://github.com/bhosker3/Capstone/blob/master/Victim%20Nework%20Research%20%26%20Plan.pdf)   
@@ -74,11 +74,11 @@ Project 2 was a success as well. Our goals were to research the victim network a
 Project 3 will begin in the Spring 2020 Semester and will have 4 major goals associated with it. The starting goal will be the configuration of the entire controlled network; each of the 15 hosts will have to be placed in the correct network segment and configured to replicate an enterprise network. From here, we will be moving towards familiarizing ourselves with the tools of the attack. Once we have a strong understanding of the tools, we will move to the final goal of attacking the actual network. As we are attacking the network, we will be documenting the process for a final presentation of the project. 
 
 #### Project 3 Objectives
-  * [Project 3 Board](https://github.com/bhosker3/Capstone/projects/5)
+[Project 3 Board](https://github.com/bhosker3/Capstone/projects/5)
 
 #### Project 3 Sprints
-  * [Sprint 1](https://github.com/bhosker3/Capstone/wiki/Project-3-Sprint-1)
-  * [Sprint 2](https://github.com/bhosker3/Capstone/wiki/Project-3-Sprint-2)
+[Sprint 1](https://github.com/bhosker3/Capstone/wiki/Project-3-Sprint-1)
+[Sprint 2](https://github.com/bhosker3/Capstone/wiki/Project-3-Sprint-2)
 
 #### Project 3 Dependencies
   [Network VMs](https://github.com/bhosker3/Capstone/blob/master/Detailed%20Closed%20Environment.JPG) 
@@ -111,24 +111,18 @@ Project 3 will begin in the Spring 2020 Semester and will have 4 major goals ass
 The main goal of Project 4 is to attack our victim network that we have spent the semester building. Now that the configuration stage is complete, all of our efforts will be put towards the attack, allowing us to pay close attention to all details relating to the attack. This project will begin with refreshing ourselves on the real APT32 attack to understand each step they took to successfully exfiltrate the data they were after. Once we understand each detail of the attack, we will be creating a plan of our own with minor changes to make this attack possible, as we are only students and not an APT. Once the plan is complete, the attack on the victim network will begin. Our attack will be fully documented to provide viewers an explanation of all the steps required to successfully execute an attack in this manner. In the future, this Wiki will contain a page dedicated to the attack.   
 
 #### Project 4 Objectives
-  * [Project 4 Board](https://github.com/bhosker3/Capstone/projects/7)
+[Project 4 Board](https://github.com/bhosker3/Capstone/projects/7)
 
 #### Project 4 Sprints
-  * [Sprint 1](https://github.com/bhosker3/Capstone/wiki/Project-4-Sprint-1)
-  * [Sprint 2](https://github.com/bhosker3/Capstone/wiki/Project-4-Sprint-2)
+[Sprint 1](https://github.com/bhosker3/Capstone/wiki/Project-4-Sprint-1)
+[Sprint 2](https://github.com/bhosker3/Capstone/wiki/Project-4-Sprint-2)
 
 #### Project 4 Dependencies
-  [Network VMs](https://github.com/bhosker3/Capstone/blob/master/Detailed%20Closed%20Environment.JPG) 
-  * Relies on VMware vSphere environment
-
-  [Network Configurations](https://github.com/bhosker3/Capstone/wiki/Network-Configurations)
-  * Configurations for each node in the network
-
-  [Malicious Tools](https://github.com/bhosker3/Capstone/blob/master/Project%20Dependencies.JPG)
+[Malicious Tools](https://github.com/bhosker3/Capstone/blob/master/Project%20Dependencies.JPG)
   * Only open source tools will be used for this project
   * Some tools, such as Cobalt Strike, are too expensive and the same goals can be achieved using alternatives, such as Metasploit
 
-  [Attack Process](https://github.com/bhosker3/Capstone/wiki/Attack-Process)
+[Attack Process](https://github.com/bhosker3/Capstone/wiki/Attack-Process)
   * A generalized look at how we attack our own victim network based on how APT32 successfully compromised an organizations network
 
 #### Project 4 Reflections
