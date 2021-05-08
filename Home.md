@@ -1,7 +1,7 @@
 
 ## APT32 Attack Lifecycle - Capstone Project
 
-Welcome to Our Senior Capstone Project! 
+Welcome to our Senior Capstone Project! 
 
 Please use the links below to navigate through our project...
 
